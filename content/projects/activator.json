@@ -1,0 +1,26 @@
+{
+  "title": "ACTIVATOR",
+  "category": "EXPERIMENTO VISUAL",
+  "year": "2026",
+  "order": 1,
+  "draft": false,
+  "cover": "/uploads/activator.webp",
+  "accent": "#81C9FA",
+  "summary": "Projeto demonstrativo para testar o site e o painel. Substitua este texto pela descrição do seu trabalho.",
+  "blocks": [
+    {
+      "_block": "statement",
+      "text": "UMA IDEIA\nEM ESTADO\nLÍQUIDO."
+    },
+    {
+      "_block": "image",
+      "image": "/uploads/activator.webp",
+      "caption": "Imagem provisória da apresentação."
+    },
+    {
+      "_block": "text",
+      "heading": "O CONCEITO",
+      "body": "Este é o espaço da narrativa do projeto: o que foi criado, qual foi a ideia e quais escolhas de direção de arte sustentam o resultado."
+    }
+  ]
+}

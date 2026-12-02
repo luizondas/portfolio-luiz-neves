@@ -1,0 +1,8 @@
+{
+  "name": "portfolio-direcao-de-arte",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio experimental com projetos editaveis pelo Pages CMS",
+  "scripts": {"build": "node build.mjs"},
+  "engines": {"node": ">=18"}
+}

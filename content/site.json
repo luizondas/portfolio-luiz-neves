@@ -1,0 +1,17 @@
+{
+  "name": "LUIZ NEVES",
+  "role": "DIREÇÃO DE ARTE",
+  "intro": "Portfólio experimental de direção de arte.",
+  "about": "Diretor de arte em construção permanente. Crio imagens, conceitos e sistemas visuais que buscam presença, tensão e personalidade. Este espaço reúne projetos, testes e experimentos em linguagem editorial e digital.",
+  "email": "",
+  "instagram": "",
+  "hero_image": "",
+  "cursor_image": "/uploads/cursor.webp",
+  "hero_background": "#81C9FA",
+  "hero_animals": [
+    "/uploads/hero-rabbit-run.png",
+    "/uploads/hero-rabbit-sit.png",
+    "/uploads/hero-deer-front.png",
+    "/uploads/hero-deer-side.png"
+  ]
+}
