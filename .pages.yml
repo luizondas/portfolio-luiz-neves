@@ -1,0 +1,110 @@
+media:
+  input: public/uploads
+  output: /uploads
+
+content:
+  - name: projetos
+    label: Projetos
+    type: collection
+    path: content/projects
+    format: json
+    filename: '{primary}.json'
+    view:
+      fields: [title, category, year, draft]
+      primary: title
+    fields:
+      - name: title
+        label: Nome do projeto
+        type: string
+        required: true
+      - name: category
+        label: Tipo de trabalho
+        type: string
+      - name: year
+        label: Ano
+        type: string
+      - name: order
+        label: Ordem na home (1 aparece primeiro)
+        type: number
+      - name: draft
+        label: Ocultar este projeto do site?
+        type: boolean
+      - name: cover
+        label: Imagem de capa
+        type: image
+      - name: accent
+        label: Cor do projeto (ex. #FF3355)
+        type: string
+      - name: summary
+        label: Descrição curta
+        type: text
+      - name: blocks
+        label: Seções da página longa
+        type: block
+        list: true
+        blocks:
+          - name: image
+            label: Imagem grande
+            fields:
+              - name: image
+                label: Imagem
+                type: image
+              - name: caption
+                label: Legenda (opcional)
+                type: string
+          - name: text
+            label: Texto e contexto
+            fields:
+              - name: heading
+                label: Subtítulo
+                type: string
+              - name: body
+                label: Texto
+                type: text
+          - name: statement
+            label: Frase de impacto
+            fields:
+              - name: text
+                label: Frase
+                type: text
+          - name: gallery
+            label: Galeria de imagens
+            fields:
+              - name: images
+                label: Imagens
+                type: image
+                options:
+                  multiple: true
+                  unique: true
+  - name: site
+    label: Textos e aparência do site
+    type: file
+    path: content/site.json
+    fields:
+      - name: name
+        label: Seu nome
+        type: string
+      - name: role
+        label: Sua área
+        type: string
+      - name: intro
+        label: Frase de abertura
+        type: text
+      - name: about
+        label: Texto sobre você
+        type: text
+      - name: email
+        label: E-mail para contato
+        type: string
+      - name: instagram
+        label: Link do Instagram
+        type: string
+      - name: hero_image
+        label: Imagem grande da abertura
+        type: image
+      - name: cursor_image
+        label: Imagem do cursor personalizado
+        type: image
+      - name: hero_background
+        label: Cor do fundo da abertura
+        type: string
